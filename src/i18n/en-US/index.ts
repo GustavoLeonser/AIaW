@@ -1,7 +1,11 @@
-// This is just an example,
-// so you can safely delete all default props below
+import components from './components'
+import composables from './composables'
+import pages from './pages'
+import views from './views'
 
 export default {
-  failed: 'Action failed',
-  success: 'Action was successful'
+  ...components,
+  ...composables,
+  ...pages,
+  ...views
 }
