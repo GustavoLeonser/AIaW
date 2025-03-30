@@ -1,16 +1,16 @@
-# 中转站对接
+# Share Link
 
-可通过链接自动设置服务商，openai 示例链接：
+You can automatically set the service provider via a link. Here's an example link for OpenAI:
 
 ```
 https://aiaw.app/set-provider?provider={"type":"openai","settings":{"apiKey":"{key}","baseURL":"{address}/v1","compatibility":"strict"}}
 ```
 
-对于其他服务商，也可以参考设置中的分享链接格式设置。
+For other service providers, you can refer to the sharing link format in the settings.
 
-## [New API](https://github.com/Calcium-Ion/new-api) 设置示例
+## [New API](https://github.com/Calcium-Ion/new-api) Configuration Example
 
-在 运营设置 > 聊天配置 中添加一项：
+Add an entry in Operation Settings > Chat Configuration:
 
 ```json
 {
